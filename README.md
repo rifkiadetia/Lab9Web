@@ -172,7 +172,7 @@ Membuat folder `config`, `views`, `helpers`, `modules/user`, dan `assets/css|js`
 ![Halaman 404](screenshoot/halaman404.png)
 
 ### Latihan 4: CRUD
-![Daftar pengguna](latihan3router.png)
+![Daftar pengguna](pengguna.png)
 ![Tambah](screenshoots/tambah.png)
 ![Ubah](screenshoots/ubah.png)
 ![Hapus](screenshoots/hapus.png)

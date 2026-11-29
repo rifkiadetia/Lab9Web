@@ -160,9 +160,9 @@ Membuat folder `config`, `views`, `helpers`, `modules/user`, dan `assets/css|js`
 ## 7. Hasil Pengujian
 
 ### Latihan 1: Template
-![Home](screenshot/latihan1home.png)
-![Profil](screenshot/latihan1profil.png)
-![Kontak](screenshot/latihan1kontak.png)
+![Home](screenshoots/Latihan1home.png)
+![Profil](screenshoots/Latihan1profil.png)
+![Kontak](screenshoots/Latihan1kontak.png)
 
 ### Latihan 2: Function
 ![Function](screenshot/05-function-dashboard.png)

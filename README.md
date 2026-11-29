@@ -165,11 +165,11 @@ Membuat folder `config`, `views`, `helpers`, `modules/user`, dan `assets/css|js`
 ![Kontak](screenshoots/Latihan1kontak.png)
 
 ### Latihan 2: Function
-![Function](screenshot/05-function-dashboard.png)
+![Function](screenshoots/function.png)
 
 ### Latihan 3: Routing
-![Rute valid](screenshot/06-routing-valid.png)
-![Halaman 404](screenshot/07-routing-404.png)
+![Rute valid](screenshoots/06-routing-valid.png)
+![Halaman 404](screenshoots/07-routing-404.png)
 
 ### Latihan 4: CRUD
 ![Daftar pengguna](screenshot/08-crud-list.png)

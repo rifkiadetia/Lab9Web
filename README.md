@@ -1,8 +1,8 @@
 # Lab9Web - Praktikum 9: PHP Modular
 
-**Nama**  : [RIFKI ADE TIA]
-**NIM**   : [312510334]
-**Kelas** : [I253C]
+**Nama**  : RIFKI ADE TIA
+**NIM**   : 312510334
+**Kelas** : I253C
 **Mata Kuliah** : Pemrograman Web
 
 ---

@@ -168,14 +168,14 @@ Membuat folder `config`, `views`, `helpers`, `modules/user`, dan `assets/css|js`
 ![Function](screenshoots/function.png)
 
 ### Latihan 3: Routing
-![Rute valid](screenshoots/06-routing-valid.png)
-![Halaman 404](screenshoots/07-routing-404.png)
+![Rute valid](screenshoots/latihan3router.png)
+![Halaman 404](screenshoot/halaman404.png)
 
 ### Latihan 4: CRUD
-![Daftar pengguna](screenshot/08-crud-list.png)
-![Tambah](screenshot/09-crud-tambah.png)
-![Ubah](screenshot/10-crud-ubah.png)
-![Hapus](screenshot/11-crud-hapus.png)
+![Daftar pengguna](latihan3router.png)
+![Tambah](screenshoots/tambah.png)
+![Ubah](screenshoots/ubah.png)
+![Hapus](screenshoots/hapus.png)
 
 ## 8. Kendala dan Solusi
 

@@ -159,13 +159,10 @@ Membuat folder `config`, `views`, `helpers`, `modules/user`, dan `assets/css|js`
 
 ## 7. Hasil Pengujian
 
-### Struktur direktori
-![Struktur direktori](screenshot/01-struktur-direktori.png)
-
 ### Latihan 1: Template
-![Home](screenshot/02-template-home.png)
-![Profil](screenshot/03-template-profil.png)
-![Kontak](screenshot/04-template-kontak.png)
+![Home](screenshot/latihan1home.png)
+![Profil](screenshot/latihan1profil.png)
+![Kontak](screenshot/latihan1kontak.png)
 
 ### Latihan 2: Function
 ![Function](screenshot/05-function-dashboard.png)

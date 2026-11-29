@@ -157,27 +157,7 @@ Membuat folder `config`, `views`, `helpers`, `modules/user`, dan `assets/css|js`
 - Pesan sukses dan gagal memakai `set_flash()` dan `tampilkan_flash()`.
 - Pesan flash hilang otomatis lewat `assets/js/app.js`.
 
-## 7. Hasil Pengujian
-
-### Latihan 1: Template
-![Home](screenshoots/Latihan1home.png)
-![Profil](screenshoots/Latihan1profil.png)
-![Kontak](screenshoots/Latihan1kontak.png)
-
-### Latihan 2: Function
-![Function](screenshoots/function.png)
-
-### Latihan 3: Routing
-![Rute valid](screenshoots/latihan3router.png)
-![Halaman 404](screenshoot/halaman404.png)
-
-### Latihan 4: CRUD
-![Daftar pengguna](pengguna.png)
-![Tambah](screenshoots/tambah.png)
-![Ubah](screenshoots/ubah.png)
-![Hapus](screenshoots/hapus.png)
-
-## 8. Kendala dan Solusi
+## 7. Kendala dan Solusi
 
 | Kendala | Solusi |
 |---|---|
@@ -189,14 +169,10 @@ Membuat folder `config`, `views`, `helpers`, `modules/user`, dan `assets/css|js`
 | URL rewrite menghasilkan 404 Apache | Mengaktifkan `mod_rewrite` dan `AllowOverride All` |
 | [Kendala lain yang Anda alami] | [Cara Anda mengatasinya] |
 
-## 9. Keamanan yang Diterapkan
+## 8. Keamanan yang Diterapkan
 
 - Whitelist rute, tidak ada `require` dari input URL.
 - Escape output dengan `htmlspecialchars` (function `e()`).
 - Prepared statement untuk semua query.
 - Operasi hapus hanya lewat POST dengan token CSRF.
 - Detail error database tidak ditampilkan ke pengguna.
-
-## 10. Repository
-
-`https://github.com/[username]/Lab9Web`
